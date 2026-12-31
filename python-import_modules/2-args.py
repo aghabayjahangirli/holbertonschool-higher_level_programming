@@ -7,6 +7,6 @@ if __name__ == "__main__":
     elif say == 1:
         print("1 argument:")
     else:
-        print("{} arguments".format(say))
+        print("{} arguments:".format(say))
     for i in range(1, say + 1):
-        print("{}: {}".format(i, sys.argv[1]))
+        print("{}: {}".format(i, sys.argv[i]))
