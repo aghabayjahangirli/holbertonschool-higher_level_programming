@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 def print_matrix_integer(matrix=[[]]):
     for row in matrix:
+        line = ""
         for a in row:
-            print("{:d}".format(a), end=" ")
-        print("")
+            line += "{:d} ".format(a)
+        print(line.strip())
